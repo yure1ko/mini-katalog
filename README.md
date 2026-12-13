@@ -40,6 +40,16 @@ flutter pub get
 flutter run             # emülatör veya fiziksel cihaz açıkken
 ```
 
+### Emülatörden çalıştırmak için
+
+```bash
+flutter emulators
+flutter emulators --launch Medium_Phone_API_37.0
+flutter run -d emulator-5554
+```
+
+`flutter emulators` komutu, bilgisayarınızdaki emülatörlerin kimliklerini (id) listeler. `Medium_Phone_API_37.0` yerine kendi emülatörünüzün kimliğini yazın. Emülatör açıldıktan sonra `flutter devices` komutuyla cihaz adını (örneğin `emulator-5554`) kontrol edebilirsiniz.
+
 ## Klasör Yapısı
 
 ```
