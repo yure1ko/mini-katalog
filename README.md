@@ -20,7 +20,9 @@ alışveriş çantası ekranları bulunur. Arayüz tamamen Türkçedir.
 
 ## Kullanılan Flutter Sürümü
 
-Flutter 3.50.3 (stable), Dart SDK >= 3.3
+Flutter 3.50.3 (stable), Dart SDK >= 3.14.3
+Ek Bilgi: Eğer sürüm sıkıntısı yaşanıyor ise Android Studio üzerinden > More Actions > SDK Manager > SDK Tools (Show package details'e tıklayın) > NDK Versiyon: 28.2.13676358 indirilebilir.
+Ayriyetten aynı ekrandan Android SDK Command-line Tools(latest) indirilebilinir.
 
 ## Gereksinimler
 
