@@ -1,0 +1,694 @@
+[
+  {
+    "id": 1,
+    "name": "Rouge Velours No. 1",
+    "category": "Dudak",
+    "tagline": "Saten ruj, 12 saat kalıcılık",
+    "description": "Altın rengi, yeniden doldurulabilir kutusunda yüksek pigmentli saten bir ruj. Kaşmir yumuşaklığındaki formülü tek dokunuşta kayar, ağırlık hissettirmez ve dudakları kurutmadan renk 12 saate kadar yerinde kalır.",
+    "price": 75,
+    "image": "assets/images/lipstick.png",
+    "specs": {
+      "Bitiş": "Saten",
+      "Ağırlık": "3,5 g",
+      "Kutu": "Yeniden doldurulabilir"
+    },
+    "shades": [
+      {
+        "name": "Kardinal Kırmızı",
+        "color": "#9A1432"
+      },
+      {
+        "name": "Antik Gül",
+        "color": "#B8566B"
+      },
+      {
+        "name": "İpek Nü",
+        "color": "#C98E7E"
+      },
+      {
+        "name": "Bordo",
+        "color": "#5A1226"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Nuit d'Or Far Paleti",
+    "category": "Göz",
+    "tagline": "16 ton, mat ve ışıltılı",
+    "description": "Sıcak bronz, erik ve şampanya altını tonlarında 16 inceltilmiş far. Gündüz için yumuşak bir dokunuştan akşam için dumanlı bir bakışa kadar kolayca geçiş yapın. Boy aynalı, lake kapaklı kutusuyla sunulur.",
+    "price": 150,
+    "image": "assets/images/palette.png",
+    "specs": {
+      "Ton sayısı": "16",
+      "Bitiş": "Mat + Işıltılı",
+      "Ağırlık": "22 g"
+    },
+    "shades": [
+      {
+        "name": "Bronz Saat",
+        "color": "#B98A5E"
+      },
+      {
+        "name": "Erik Dumanı",
+        "color": "#6E3F5C"
+      },
+      {
+        "name": "Şampanya",
+        "color": "#E3C98F"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Élixir Cilt Fondöteni",
+    "category": "Yüz",
+    "tagline": "Serum katkılı, ışıltılı bitiş",
+    "description": "Hyaluronik asit ve bitkisel yağlarla zenginleştirilmiş, hafif ve kat kat uygulanabilen fondöten. Cilde karışarak doğal ve parlak bir görünüm verir, gün boyu rahatlık sağlar. Altın damlalıklı, el cilalı cam şişede sunulur.",
+    "price": 185,
+    "image": "assets/images/foundation.png",
+    "specs": {
+      "Kapatıcılık": "Orta",
+      "Hacim": "30 ml",
+      "SPF": "20"
+    },
+    "shades": [
+      {
+        "name": "Porselen",
+        "color": "#F3D9C4"
+      },
+      {
+        "name": "Kum",
+        "color": "#E2BE9C"
+      },
+      {
+        "name": "Bal",
+        "color": "#C99A6E"
+      },
+      {
+        "name": "Mocha",
+        "color": "#8F5E3E"
+      },
+      {
+        "name": "Espresso",
+        "color": "#5B3A28"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Golden Hour Aydınlatıcı",
+    "category": "Yüz",
+    "tagline": "Sıvı altın parıltısı",
+    "description": "24 ayar altın pigmentiyle zenginleştirilmiş, pişirilmiş formda aydınlatıcı. Elmacık kemiklerinde yumuşak ve artırılabilir bir parıltı bırakır. Koleksiyonluk yuvarlak kutusunda gelir.",
+    "price": 120,
+    "image": "assets/images/highlighter.png",
+    "specs": {
+      "Bitiş": "Işıltılı",
+      "Ağırlık": "9 g",
+      "Kutu": "Metal"
+    },
+    "shades": [
+      {
+        "name": "Şampanya Altını",
+        "color": "#E9CB8E"
+      },
+      {
+        "name": "Rose Gold",
+        "color": "#E3AE9B"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Noir Intense Maskara",
+    "category": "Göz",
+    "tagline": "Hacim, uzunluk, derin siyah",
+    "description": "Kirpikleri kaldıran ve ayıran hassas fırçalı, ultra siyah hacim maskarası. Dağılmaz ve pul pul olmaz, sıcak suyla kolayca temizlenir.",
+    "price": 58,
+    "image": "assets/images/mascara.png",
+    "specs": {
+      "Bitiş": "Yoğun siyah",
+      "Hacim": "9 ml",
+      "Kalıcılık": "Suya dayanıklı"
+    },
+    "shades": [
+      {
+        "name": "Noir (Siyah)",
+        "color": "#1C1619"
+      },
+      {
+        "name": "Brun (Kahve)",
+        "color": "#4A3028"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Rose Poudré Allık",
+    "category": "Yanak",
+    "tagline": "İpeksi pudra allık",
+    "description": "Hafif bir pembelikten gür bir gül yanağına kadar kademeli olarak uygulanan, ipek yumuşaklığında pudra allık. İnci tozuyla zenginleştirilmiş, rose gold çerçeveli kompakt kutusunda sunulur.",
+    "price": 88,
+    "image": "assets/images/blush.png",
+    "specs": {
+      "Bitiş": "Yumuşak inci",
+      "Ağırlık": "6 g",
+      "Kutu": "Kompakt"
+    },
+    "shades": [
+      {
+        "name": "Rose Poudré",
+        "color": "#E7939B"
+      },
+      {
+        "name": "Şeftali",
+        "color": "#EDA283"
+      },
+      {
+        "name": "Böğürtlen",
+        "color": "#B14A66"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Poudre Libre Sabitleyici Pudra",
+    "category": "Yüz",
+    "tagline": "İpek inceliğinde toz pudra",
+    "description": "Makyajı sabitleyen, ince çizgileri flulaştıran ve pudralı görünüm bırakmadan parlamayı kontrol eden ağırlıksız toz pudra. Altın kevgirli kapağıyla cam kavanozda gelir.",
+    "price": 110,
+    "image": "assets/images/powder.png",
+    "specs": {
+      "Bitiş": "Soft focus",
+      "Ağırlık": "30 g",
+      "Tip": "Toz pudra"
+    },
+    "shades": [
+      {
+        "name": "Şeffaf",
+        "color": "#F1E5D5"
+      },
+      {
+        "name": "Sıcak Bej",
+        "color": "#DDBF9E"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Sérum Lèvres Dudak Bakımı",
+    "category": "Dudak",
+    "tagline": "Parlak renk ve bakım",
+    "description": "Hafif bir renk dokunuşu ve ayna gibi parlaklık sunan nemlendirici dudak serumu. Peptitler ve bitkisel yağlar dudakları gün boyu yumuşak, pürüzsüz ve dolgun tutar.",
+    "price": 65,
+    "image": "assets/images/lip_serum.png",
+    "specs": {
+      "Bitiş": "Yüksek parlaklık",
+      "Hacim": "6 ml",
+      "Bakım": "Nemlendirici"
+    },
+    "shades": [
+      {
+        "name": "Mercan",
+        "color": "#E2826E"
+      },
+      {
+        "name": "Gül Ağacı",
+        "color": "#B76A6B"
+      },
+      {
+        "name": "Şeffaf",
+        "color": "#F2D4C8"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Gloss Cristal Dudak Parlatıcısı",
+    "category": "Dudak",
+    "tagline": "Kristal parlaklık",
+    "description": "Yapışkan olmayan, yastık gibi hafif dokusuyla dudaklara cam gibi bir parlaklık veren lüks dudak parlatıcısı. Tek başına ya da rujun üstüne kullanılabilir.",
+    "price": 52,
+    "image": "assets/images/gloss.png",
+    "specs": {
+      "Bitiş": "Cam parlaklığı",
+      "Hacim": "8 ml",
+      "Doku": "Yapışmaz"
+    },
+    "shades": [
+      {
+        "name": "Mercan Işığı",
+        "color": "#EA9680"
+      },
+      {
+        "name": "Pudra Pembe",
+        "color": "#E6A9B2"
+      },
+      {
+        "name": "Kristal",
+        "color": "#F6DCD2"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Contour Précis Dudak Kalemi",
+    "category": "Dudak",
+    "tagline": "Hassas dudak konturu",
+    "description": "Kayma yapmadan kalıcı bir çizgi sağlayan, kadifemsi dokulu dudak kalemi. Ruj rengini yerinde tutar ve dudak hatlarını kusursuz belirler.",
+    "price": 45,
+    "image": "assets/images/lip_liner.png",
+    "specs": {
+      "Bitiş": "Mat",
+      "Ağırlık": "1,2 g",
+      "Kalıcılık": "8 saat"
+    },
+    "shades": [
+      {
+        "name": "Kırmızı",
+        "color": "#AA2842"
+      },
+      {
+        "name": "Gül Kurusu",
+        "color": "#A8566A"
+      },
+      {
+        "name": "Nü",
+        "color": "#C48A78"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Trait Fin Eyeliner",
+    "category": "Göz",
+    "tagline": "Hassas çizgi, tek hamle",
+    "description": "Ultra ince uçlu, kolay uygulanan ve gün boyu dağılmayan likit eyeliner. Tek hamlede keskin ya da belirgin kanatlar çizmenizi sağlar.",
+    "price": 54,
+    "image": "assets/images/eyeliner.png",
+    "specs": {
+      "Bitiş": "Parlak siyah",
+      "Uç": "0,1 mm",
+      "Kalıcılık": "Suya dayanıklı"
+    },
+    "shades": [
+      {
+        "name": "Noir (Siyah)",
+        "color": "#14101A"
+      },
+      {
+        "name": "Gece Mavisi",
+        "color": "#1C2450"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Sourcil Parfait Kaş Kalemi",
+    "category": "Göz",
+    "tagline": "Doğal ve dolgun kaşlar",
+    "description": "Kaşlardaki boşlukları doğal bir görünümle dolduran, çift taraflı fırçalı kaş kalemi. Gün boyu yerinde kalır.",
+    "price": 62,
+    "image": "assets/images/brow.png",
+    "specs": {
+      "Bitiş": "Mat",
+      "Ağırlık": "1,1 g",
+      "Kalıcılık": "12 saat"
+    },
+    "shades": [
+      {
+        "name": "Açık Kahve",
+        "color": "#9A7452"
+      },
+      {
+        "name": "Koyu Kahve",
+        "color": "#58392E"
+      },
+      {
+        "name": "Siyah-Kahve",
+        "color": "#2D2220"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Voile Kapatıcı",
+    "category": "Yüz",
+    "tagline": "Işık veren kapatıcı",
+    "description": "Göz altı morluklarını ve lekeleri hafif bir dokuyla kapatan, aydınlatıcı etkili kapatıcı. Fırça uçlu şişesiyle hassas uygulama sağlar.",
+    "price": 72,
+    "image": "assets/images/concealer.png",
+    "specs": {
+      "Kapatıcılık": "Orta-yüksek",
+      "Hacim": "6 ml",
+      "Bitiş": "Doğal parlak"
+    },
+    "shades": [
+      {
+        "name": "Fildişi",
+        "color": "#F4DCC4"
+      },
+      {
+        "name": "Bej",
+        "color": "#E4BE9A"
+      },
+      {
+        "name": "Karamel",
+        "color": "#BE8C62"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Soleil Bronzlaştırıcı",
+    "category": "Yüz",
+    "tagline": "Güneş öpmüş cilt etkisi",
+    "description": "Cilde sıcak ve doğal bir bronzluk veren, ipeksi dokulu bronzer. Kare siyah kutusunda ve altın detaylı kapağıyla sunulur.",
+    "price": 96,
+    "image": "assets/images/bronzer.png",
+    "specs": {
+      "Bitiş": "Yumuşak mat",
+      "Ağırlık": "10 g",
+      "Kutu": "Kompakt"
+    },
+    "shades": [
+      {
+        "name": "Altın Bronz",
+        "color": "#C4905F"
+      },
+      {
+        "name": "Karamel",
+        "color": "#A86F46"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Pétale Likit Allık",
+    "category": "Yanak",
+    "tagline": "Taze ve doğal yanak",
+    "description": "Cilde damla damla karışan, taze bir pembelik veren likit allık. Damlalıklı şişesi sayesinde yoğunluğu kolayca ayarlanır.",
+    "price": 72,
+    "image": "assets/images/liquid_blush.png",
+    "specs": {
+      "Bitiş": "Doğal parlak",
+      "Hacim": "15 ml",
+      "Doku": "Likit"
+    },
+    "shades": [
+      {
+        "name": "Gül",
+        "color": "#EC8092"
+      },
+      {
+        "name": "Şeftali",
+        "color": "#F0A483"
+      },
+      {
+        "name": "Mercan",
+        "color": "#E8705E"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Soleil Allık Çubuğu",
+    "category": "Yanak",
+    "tagline": "Kolay uygulama, anında renk",
+    "description": "Parmak uçlarıyla veya fırçayla kolayca sürülebilen kremsi allık çubuğu. Yanaklara anında sağlıklı bir canlılık verir.",
+    "price": 69,
+    "image": "assets/images/blush_stick.png",
+    "specs": {
+      "Bitiş": "Kremsi",
+      "Ağırlık": "8 g",
+      "Kutu": "Döner çubuk"
+    },
+    "shades": [
+      {
+        "name": "Şeftali",
+        "color": "#EA9A86"
+      },
+      {
+        "name": "Gül",
+        "color": "#E27D8E"
+      },
+      {
+        "name": "Mürdüm",
+        "color": "#9A3F5C"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Laque Rouge Oje",
+    "category": "Tırnak",
+    "tagline": "Derin kırmızı, yüksek parlaklık",
+    "description": "Tek katta kapatıcı, ayna gibi parlak bir bitiş sunan lüks oje. Geniş fırçası tırnağa pürüzsüzce yayılır, 7 güne kadar çatlamaz.",
+    "price": 38,
+    "image": "assets/images/polish_red.png",
+    "specs": {
+      "Bitiş": "Parlak",
+      "Hacim": "13 ml",
+      "Kalıcılık": "7 gün"
+    },
+    "shades": [
+      {
+        "name": "Rouge Parisien",
+        "color": "#B01632"
+      },
+      {
+        "name": "Bordo",
+        "color": "#6A1428"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Nude Soie Oje",
+    "category": "Tırnak",
+    "tagline": "İpeksi nü tonlar",
+    "description": "Zarif ve zamansız nü tonlarda, ipeksi görünümlü oje. Günlük şıklığa ve özel günlere eşlik eder.",
+    "price": 38,
+    "image": "assets/images/polish_nude.png",
+    "specs": {
+      "Bitiş": "Saten",
+      "Hacim": "13 ml",
+      "Kalıcılık": "7 gün"
+    },
+    "shades": [
+      {
+        "name": "Bej",
+        "color": "#DEB296"
+      },
+      {
+        "name": "Pudra",
+        "color": "#E8C9BC"
+      },
+      {
+        "name": "Kum",
+        "color": "#C9A388"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Cristal Üst Kat",
+    "category": "Tırnak",
+    "tagline": "Jel etkili koruyucu parlaklık",
+    "description": "Ojenin ömrünü uzatan, jel görünümü veren hızlı kuruyan şeffaf üst kat. Çizilmelere ve renk solmasına karşı koruma sağlar.",
+    "price": 42,
+    "image": "assets/images/top_coat.png",
+    "specs": {
+      "Bitiş": "Jel parlaklık",
+      "Hacim": "13 ml",
+      "Kuruma": "Hızlı"
+    },
+    "shades": [
+      {
+        "name": "Şeffaf",
+        "color": "#E2E8F4"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Pinceau Fondöten Fırçası",
+    "category": "Fırça",
+    "tagline": "Pürüzsüz ve kusursuz uygulama",
+    "description": "Sentetik, sık dokulu kılları sayesinde fondöteni çizgisiz yayan düz uçlu fırça. Sap kısmı el yapımıdır ve ergonomik bir tutuş sağlar.",
+    "price": 58,
+    "image": "assets/images/brush_foundation.png",
+    "specs": {
+      "Uç": "Düz",
+      "Kıl": "Sentetik",
+      "Sap": "Mat siyah"
+    },
+    "shades": [
+      {
+        "name": "Gül",
+        "color": "#C48C8C"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Kabuki Pudra Fırçası",
+    "category": "Fırça",
+    "tagline": "Yumuşacık pudra uygulaması",
+    "description": "Pudra, bronzer ve aydınlatıcıyı eşit ve hafifçe yaymak için tasarlanmış yoğun kıllı kabuki fırça. Yüzde ipek gibi bir his bırakır.",
+    "price": 64,
+    "image": "assets/images/brush_kabuki.png",
+    "specs": {
+      "Uç": "Kabuki",
+      "Kıl": "Sentetik",
+      "Sap": "Mat siyah"
+    },
+    "shades": [
+      {
+        "name": "Pudra",
+        "color": "#D6A0A0"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Atelier 3'lü Fırça Seti",
+    "category": "Fırça",
+    "tagline": "Yüz ve göz için üçlü set",
+    "description": "Fondöten, allık ve far uygulaması için seçilmiş üç fırçadan oluşan hediyelik set. Altın detaylı, mat siyah saplı fırçalar saklama çantasıyla birlikte gelir.",
+    "price": 120,
+    "image": "assets/images/brush_set.png",
+    "specs": {
+      "Parça": "3",
+      "Kıl": "Sentetik",
+      "Çanta": "Dahil"
+    },
+    "shades": [
+      {
+        "name": "Gül",
+        "color": "#C48C8C"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Nuit Étoilée Eau de Parfum",
+    "category": "Parfüm",
+    "tagline": "Yıldızlı gecenin kokusu",
+    "description": "Bergamot, iris ve vanilyanın büyülü buluşması. Yıldızlı bir gecenin zarafetini yansıtan, gizemli ve kalıcı bir parfüm.",
+    "price": 210,
+    "image": "assets/images/perfume_nuit.png",
+    "specs": {
+      "Hacim": "50 ml",
+      "Notalar": "Bergamot, iris, vanilya",
+      "Tip": "Eau de Parfum"
+    },
+    "shades": [
+      {
+        "name": "50 ml",
+        "color": "#282C6E"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Rose Absolue Eau de Parfum",
+    "category": "Parfüm",
+    "tagline": "Çiçeksi ve romantik",
+    "description": "Bulgar gülü, şakayık ve misk notalarıyla örülmüş çiçeksi bir koku. Yuvarlak cam şişesi ve altın kapağıyla koleksiyonluktur.",
+    "price": 195,
+    "image": "assets/images/perfume_rose.png",
+    "specs": {
+      "Hacim": "50 ml",
+      "Notalar": "Gül, şakayık, misk",
+      "Tip": "Eau de Parfum"
+    },
+    "shades": [
+      {
+        "name": "50 ml",
+        "color": "#EC96AA"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Ambre Doré Eau de Parfum",
+    "category": "Parfüm",
+    "tagline": "Sıcak ve baharatlı amber",
+    "description": "Amber, tonka fasulyesi ve sandal ağacının sıcak karışımı. Soğuk günlerde sarıp sarmalayan, derin ve unutulmaz bir iz bırakır.",
+    "price": 240,
+    "image": "assets/images/perfume_ambre.png",
+    "specs": {
+      "Hacim": "75 ml",
+      "Notalar": "Amber, tonka, sandal",
+      "Tip": "Eau de Parfum"
+    },
+    "shades": [
+      {
+        "name": "75 ml",
+        "color": "#D68C32"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Crème Précieuse Yüz Kremi",
+    "category": "Cilt Bakımı",
+    "tagline": "Yoğun nem ve ışıltı",
+    "description": "Hyaluronik asit ve peptitlerle zenginleştirilmiş, cildi gün boyu nemlendiren zengin yüz kremi. Altın kapaklı kavanozunda sunulur.",
+    "price": 260,
+    "image": "assets/images/cream.png",
+    "specs": {
+      "Hacim": "50 ml",
+      "Cilt Tipi": "Normal-kuru",
+      "SPF": "Yok"
+    },
+    "shades": [
+      {
+        "name": "50 ml",
+        "color": "#F6EEE4"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Sérum Éclat Cilt Serumu",
+    "category": "Cilt Bakımı",
+    "tagline": "Aydınlık ve pürüzsüz cilt",
+    "description": "C vitamini ve niasinamid içeren, cildi aydınlatan ve ton eşitleyen hafif serum. Damlalıklı şişesiyle kolay kullanım sunar.",
+    "price": 180,
+    "image": "assets/images/serum.png",
+    "specs": {
+      "Hacim": "30 ml",
+      "Cilt Tipi": "Tüm ciltler",
+      "İçerik": "C vitamini"
+    },
+    "shades": [
+      {
+        "name": "30 ml",
+        "color": "#F0D682"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Huile Divine Yüz Yağı",
+    "category": "Cilt Bakımı",
+    "tagline": "Besleyici altın yağ",
+    "description": "Argan, jojoba ve gül yağından oluşan, cildi yumuşatan ve ışıltı katan besleyici yüz yağı. Makyajdan önce ya da gece bakımı olarak kullanılır.",
+    "price": 150,
+    "image": "assets/images/face_oil.png",
+    "specs": {
+      "Hacim": "30 ml",
+      "Cilt Tipi": "Kuru",
+      "İçerik": "Argan, jojoba"
+    },
+    "shades": [
+      {
+        "name": "30 ml",
+        "color": "#DEA046"
+      }
+    ]
+  }
+]
